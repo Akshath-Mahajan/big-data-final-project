@@ -1,0 +1,18 @@
+.venv/
+data/
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Private style references (owner-proprietary), never commit
+figs/
+references/
+# NYU slide template (NYU internal use)
+slides/
+
+# Dataproc output: the numbers we report are copied into reports/tables/
+performance/results/
+performance_results.tar.gz
