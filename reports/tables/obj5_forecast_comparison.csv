@@ -1,0 +1,21 @@
+horizon,test window,method,WAPE,bias,train rows
+1 week ahead,Pre-COVID: Sep 2019 to Mar 2020,Last year,0.3274999237358545,0.12022653741040457,
+1 week ahead,Pre-COVID: Sep 2019 to Mar 2020,Last year x recent trend,0.274731702620698,0.020743903519755635,
+1 week ahead,Pre-COVID: Sep 2019 to Mar 2020,Most recent known week,0.290324891241347,0.006108159904678834,
+1 week ahead,Pre-COVID: Sep 2019 to Mar 2020,Average of last 4 known weeks,0.2571158560037229,0.0011267279810458497,
+1 week ahead,Pre-COVID: Sep 2019 to Mar 2020,GBT (MLlib),0.27403025459549585,0.009337737786981881,2622.0
+1 week ahead,2020: Mar to Sep 2020,Last year,0.28540075352848543,0.1391610372790557,
+1 week ahead,2020: Mar to Sep 2020,Last year x recent trend,0.23359791673147112,-0.005112603104987401,
+1 week ahead,2020: Mar to Sep 2020,Most recent known week,0.2365117910528304,-0.0038392668795776963,
+1 week ahead,2020: Mar to Sep 2020,Average of last 4 known weeks,0.2965113740611555,-0.0011802704068366587,
+1 week ahead,2020: Mar to Sep 2020,GBT (MLlib),0.22410703038807078,-0.03533231152043936,4104.0
+4 weeks ahead,Pre-COVID: Sep 2019 to Mar 2020,Last year,0.3274999237358545,0.12022653741040457,
+4 weeks ahead,Pre-COVID: Sep 2019 to Mar 2020,Last year x recent trend,0.2979587258922368,0.03955926262786136,
+4 weeks ahead,Pre-COVID: Sep 2019 to Mar 2020,Most recent known week,0.33476804633988927,-0.0004317148785665248,
+4 weeks ahead,Pre-COVID: Sep 2019 to Mar 2020,Average of last 4 known weeks,0.3329358002441649,0.015524351889347088,
+4 weeks ahead,Pre-COVID: Sep 2019 to Mar 2020,GBT (MLlib),0.3332718391994468,0.04464885592960788,2280.0
+4 weeks ahead,2020: Mar to Sep 2020,Last year,0.28540075352848543,0.1391610372790557,
+4 weeks ahead,2020: Mar to Sep 2020,Last year x recent trend,0.25399355272895136,-0.021121439166789435,
+4 weeks ahead,2020: Mar to Sep 2020,Most recent known week,0.38387382813074894,-0.004337571931063877,
+4 weeks ahead,2020: Mar to Sep 2020,Average of last 4 known weeks,0.3823036705078959,-0.008556669168616748,
+4 weeks ahead,2020: Mar to Sep 2020,GBT (MLlib),0.31061173948001664,0.01661148688177816,3762.0

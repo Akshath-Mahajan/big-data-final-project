@@ -1,0 +1,55 @@
+season,product_type_name,peak_wk,rule_weeks_after_peak,hm_weeks_after_peak,hm_minus_rule
+Summer 2019,Sarong,39,1,5.0,4.0
+Summer 2019,Heeled sandals,40,3,7.0,4.0
+Summer 2019,Polo shirt,40,4,13.0,9.0
+Summer 2019,Sandals,40,5,2.0,-3.0
+Summer 2019,Wedge,40,5,2.0,-3.0
+Summer 2019,Ballerinas,40,6,1.0,-5.0
+Summer 2019,Dress,40,6,4.0,-2.0
+Summer 2019,Shorts,40,6,4.0,-2.0
+Summer 2019,Sunglasses,40,6,2.0,-4.0
+Summer 2019,Vest top,40,6,4.0,-2.0
+Summer 2019,Bikini top,39,7,5.0,-2.0
+Summer 2019,Dungarees,40,7,2.0,-5.0
+Summer 2019,Flat shoe,43,7,10.0,3.0
+Summer 2019,Jumpsuit/Playsuit,39,7,4.0,-3.0
+Summer 2019,Swimsuit,39,7,5.0,-2.0
+Summer 2019,Swimwear bottom,39,7,5.0,-2.0
+Summer 2019,T-shirt,40,8,22.0,14.0
+Summer 2020,Flat shoe,92,2,1.0,-1.0
+Summer 2020,Sandals,92,2,1.0,-1.0
+Summer 2020,Dress,92,3,1.0,-2.0
+Summer 2020,Dungarees,81,3,10.0,7.0
+Summer 2020,Shorts,91,3,7.0,4.0
+Summer 2020,Swimsuit,91,3,1.0,-2.0
+Summer 2020,Wedge,92,3,1.0,-2.0
+Summer 2020,Bikini top,91,4,4.0,0.0
+Summer 2020,Heeled sandals,92,4,1.0,-3.0
+Summer 2020,Sarong,80,4,19.0,15.0
+Summer 2020,Swimwear bottom,91,4,4.0,0.0
+Summer 2020,Polo shirt,92,5,,
+Summer 2020,Ballerinas,92,6,1.0,-5.0
+Summer 2020,Jumpsuit/Playsuit,92,8,1.0,-7.0
+Summer 2020,Vest top,92,8,,
+Summer 2020,T-shirt,92,10,,
+Summer 2020,Sunglasses,87,12,5.0,-7.0
+Winter 2018/19,Gloves,9,2,15.0,13.0
+Winter 2018/19,Underwear Tights,12,4,1.0,-3.0
+Winter 2018/19,Robe,10,5,3.0,-2.0
+Winter 2018/19,Hat/beanie,9,6,6.0,0.0
+Winter 2018/19,Pyjama set,14,6,1.0,-5.0
+Winter 2018/19,Coat,2,9,7.0,-2.0
+Winter 2018/19,Boots,9,11,8.0,-3.0
+Winter 2018/19,Scarf,9,11,4.0,-7.0
+Winter 2018/19,Sweater,2,18,7.0,-11.0
+Winter 2018/19,Hoodie,2,21,1.0,-20.0
+Winter 2019/20,Underwear Tights,64,3,1.0,-2.0
+Winter 2019/20,Coat,61,6,1.0,-5.0
+Winter 2019/20,Gloves,61,6,1.0,-5.0
+Winter 2019/20,Hoodie,54,6,8.0,2.0
+Winter 2019/20,Pyjama set,61,6,1.0,-5.0
+Winter 2019/20,Robe,61,6,1.0,-5.0
+Winter 2019/20,Boots,63,8,2.0,-6.0
+Winter 2019/20,Hat/beanie,61,10,1.0,-9.0
+Winter 2019/20,Scarf,61,11,1.0,-10.0
+Winter 2019/20,Sweater,54,14,8.0,-6.0
